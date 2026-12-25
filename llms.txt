@@ -1,0 +1,26 @@
+# Greenhouse Jobs Scraper MCP Wrapper Kit
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for the Greenhouse Jobs Scraper - Tech Hiring Data Actor on Apify. Reads public Greenhouse ATS job boards via the official job board API without login or API keys, returning job titles, companies, departments, locations, remote eligibility (remote_scope, is_hybrid, visa_sponsorship, timezone_requirement), employment type, posted dates, full descriptions, and apply URLs.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/greenhouse-jobs-scraper-mcp/blob/main/README.md): Overview, tool catalog, client configs, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/greenhouse-jobs-scraper-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/greenhouse-jobs-scraper-mcp/blob/main/python/greenhouse_jobs_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/greenhouse-jobs-scraper-mcp/blob/main/examples/live-sample-jobs.json): Verified live Apify dataset output from run G9gTgZky90ptD9Xzt (dataset ltALULyxLIJvBqeCk, 3 Stripe engineering jobs with descriptions and remote eligibility fields).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/greenhouse-jobs-scraper-mcp/blob/main/server.json): server.json schema 2025-12-11.
+- [Apify Actor Page](https://apify.com/benthepythondev/greenhouse-jobs-scraper): Actor documentation, input schema, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/greenhouse-jobs-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `search_greenhouse_jobs`: Search open jobs across 1 to 50 Greenhouse company board tokens with keywords, location, remoteOnly, maxResults, includeDescription, remoteScope, and maxTotalChargeUsd.
+- `find_remote_eligible_jobs`: Fetch Greenhouse jobs with descriptions enabled and filter by real remote eligibility (remoteScope such as worldwide, country:US, region:EMEA, excludeHybrid, requireVisaSponsorship).
+- `monitor_company_departments`: Track open hiring across target Greenhouse company tokens grouped by company and department, sorted newest first by posted_date.
+- `summarize_greenhouse_hiring`: Aggregate a Greenhouse scrape into company counts, top departments, top locations, remote vs hybrid split, remote_scope breakdown, visa_sponsorship breakdown, employment_type breakdown, and newest open role.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/greenhouse-jobs-scraper
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/greenhouse-jobs-scraper
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~greenhouse-jobs-scraper/run-sync-get-dataset-items?clean=true&format=json
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-25

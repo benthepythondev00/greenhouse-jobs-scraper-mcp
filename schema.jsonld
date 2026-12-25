@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Greenhouse Jobs Scraper MCP Wrapper Kit",
+      "description": "MIT-licensed zero-dependency Node.js and Python MCP stdio server for Greenhouse Jobs Scraper - Tech Hiring Data on Apify.",
+      "codeRepository": "https://github.com/benthepythondev00/greenhouse-jobs-scraper-mcp",
+      "license": "https://opensource.org/licenses/MIT",
+      "programmingLanguage": [
+        "JavaScript",
+        "Python"
+      ],
+      "runtimePlatform": [
+        "Node.js >= 18",
+        "Python >= 3.10"
+      ],
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "author": {
+        "@type": "Person",
+        "name": "benthepythondev00",
+        "url": "https://github.com/benthepythondev00"
+      },
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "Greenhouse Jobs Scraper - Tech Hiring Data",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Cloud",
+        "url": "https://apify.com/benthepythondev/greenhouse-jobs-scraper",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Apify Free Plan (Pay per Job)",
+            "price": "0.0019",
+            "priceCurrency": "USD",
+            "description": "$0.0019 per saved job ($1.90 per 1,000 jobs) plus $0.00005 per GB actor start on Apify Free plan. Filtered-out jobs are not charged."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Starter / Bronze Plan (Pay per Job)",
+            "price": "0.00171",
+            "priceCurrency": "USD",
+            "description": "$0.00171 per saved job ($1.71 per 1,000 jobs) plus $0.000045 per GB actor start on Apify Starter/Bronze plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Scale / Silver Plan (Pay per Job)",
+            "price": "0.001615",
+            "priceCurrency": "USD",
+            "description": "$0.001615 per saved job ($1.62 per 1,000 jobs) plus $0.0000425 per GB actor start on Apify Scale/Silver plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Business / Gold+ Plan (Pay per Job)",
+            "price": "0.00152",
+            "priceCurrency": "USD",
+            "description": "$0.00152 per saved job ($1.52 per 1,000 jobs) plus $0.00004 per GB actor start on Apify Business/Gold and higher plans."
+          }
+        ]
+      }
+    }
+  ]
+}

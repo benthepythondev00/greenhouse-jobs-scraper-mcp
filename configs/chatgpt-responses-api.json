@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4.1",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "greenhouse_jobs_scraper",
+      "server_url": "https://mcp.apify.com/?actors=benthepythondev/greenhouse-jobs-scraper",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      },
+      "require_approval": "never"
+    }
+  ],
+  "input": "Search Greenhouse job boards for Stripe and Cloudflare engineering roles (maxResults=10, includeDescription=true) and list each role's title, company, departments, location, remote_scope, visa_sponsorship, posted_date, and job_url."
+}

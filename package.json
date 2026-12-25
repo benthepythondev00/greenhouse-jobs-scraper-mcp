@@ -1,0 +1,44 @@
+{
+  "name": "greenhouse-jobs-scraper-mcp",
+  "version": "1.0.0",
+  "description": "MIT-licensed zero-dependency Node.js and Python MCP stdio server for Greenhouse Jobs Scraper - Tech Hiring Data on Apify.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "greenhouse-jobs-scraper-mcp": "src/server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/test_wrapper.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "greenhouse",
+    "greenhouse-jobs-scraper",
+    "tech-jobs",
+    "ats-jobs",
+    "apify",
+    "claude",
+    "cursor",
+    "ai-agents"
+  ],
+  "homepage": "https://apify.com/benthepythondev/greenhouse-jobs-scraper",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/greenhouse-jobs-scraper-mcp.git"
+  },
+  "author": "benthepythondev00",
+  "files": [
+    "src/",
+    "python/",
+    "configs/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ]
+}

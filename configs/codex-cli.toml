@@ -1,0 +1,6 @@
+[mcp_servers.greenhouse-jobs-scraper]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/greenhouse-jobs-scraper-mcp/src/server.mjs"]
+
+[mcp_servers.greenhouse-jobs-scraper.env]
+APIFY_TOKEN = "YOUR_APIFY_TOKEN"

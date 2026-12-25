@@ -1,0 +1,20 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "apify_token",
+      "description": "Apify API token (https://console.apify.com/settings/integrations)",
+      "password": true
+    }
+  ],
+  "servers": {
+    "greenhouse-jobs-scraper": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${workspaceFolder}/src/server.mjs"],
+      "env": {
+        "APIFY_TOKEN": "${input:apify_token}"
+      }
+    }
+  }
+}
